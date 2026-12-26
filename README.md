@@ -1,76 +1,76 @@
-<h1 align="center">Hi 👋, I'm Yehor Savchuk</h1>
-<h3 align="center">Android & Web Developer | Applied Informatics Graduate</h3>
+<img src="./banner.svg" alt="Yehor Savchuk, mobile and full-stack developer" width="100%">
 
 <p align="center">
-  I build mobile and web applications.
+  <a href="https://www.linkedin.com/in/yehor-savchuk/"><img src="https://img.shields.io/badge/LinkedIn-yehor--savchuk-7F52FF?style=for-the-badge" alt="LinkedIn: yehor-savchuk"></a>
+  <img src="https://img.shields.io/badge/Based_in-Slovakia-2B1B52?style=for-the-badge" alt="Based in Slovakia">
 </p>
 
-<p align="center">
-  <a href="https://linkedin.com/in/yehor-savchuk" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Yehor%20Savchuk-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=yehorsk&label=Profile%20views&color=0e75b6&style=for-the-badge" />
-</p>
+Hi, I'm Yehor 👋 I build Android and multiplatform apps in Kotlin, along with the APIs and web admin panels behind them. I'm studying for a master's in Applied Informatics at Constantine the Philosopher University in Nitra.
 
----
+## 🔭 Now building: Medical Platform
 
-## About Me
+<img src="./medical.svg" alt="Animated 3D medical cross" width="150" align="right">
 
-- 🎓 Bachelor’s degree in **Applied Informatics**
-- 📚 Currently pursuing a **Master’s degree**
-- 📱 Android developer using **Kotlin & Jetpack Compose**
-- 🌐 Web development experience with **Vue.js & Laravel**
-- ⚙️ Currently learning **Spring Boot & PostgreSQL**
-- 🚀 Focused on building scalable, maintainable, and clean systems
+My master's thesis: a multiplatform service where doctors and patients can share health records, plan appointments and chat securely. The focus is on privacy, with role-based access and an audit trail for sensitive data.
 
----
+<br clear="both">
 
-## Tech Stack
+| Part | Built with |
+| :-- | :-- |
+| 📱 [Android and desktop client](https://github.com/YehorSk/medical-platform-mobile) | Kotlin Multiplatform, Compose Multiplatform |
+| ⚙️ [Backend API](https://github.com/YehorSk/medical-platform-backend) | Kotlin, Spring Boot, JWT |
+| 🖥️ [Admin web app](https://github.com/YehorSk/medical-platform-web) | Vue.js |
 
-### Mobile
-<p>
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white"/>
-</p>
+## 🚀 Featured projects
 
-### Web
-<p>
-  <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Vuetify-1867C0?style=for-the-badge&logo=vuetify&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-</p>
+### 🍽️ [Platea](https://github.com/YehorSk/Restaurant-Reservation-Ordering-App)
 
-### Backend & Database
-<p>
-  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-</p>
+<img src="./platea.svg" alt="Animated 3D plate with cutlery" width="150" align="right">
 
-### Tools & Other
-<p>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Amazon%20S3-569A31?style=for-the-badge&logo=amazonaws&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white"/>
-</p>
+Table reservations and food ordering for restaurants. Customers book tables and track dine-in or delivery orders, while waiters, chefs and admins each get their own module. Includes a web admin panel and a REST API.
 
----
+`Kotlin` `Jetpack Compose` `Hilt` `Room` `Retrofit` `Firebase` `PHP` `Vue.js`
 
-## GitHub Stats
+[Download the APK](https://github.com/YehorSk/Restaurant-Reservation-Ordering-App/releases)
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=yehorsk&show_icons=true&theme=transparent&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yehorsk&layout=compact&theme=transparent&hide_border=true" />
-</p>
+<br clear="both">
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=yehorsk&theme=transparent&hide_border=true" />
-</p>
+### ✅ [Taskly](https://github.com/YehorSk/Taskly)
+
+<img src="./taskly.svg" alt="Animated 3D to-do list" width="150" align="right">
+
+An Android app for to-dos and notes, with scheduled notifications, a home screen widget and a dark theme. Available in English, Slovak and Ukrainian.
+
+`Kotlin` `Jetpack Compose` `MVI` `Koin` `Room` `DataStore`
+
+<br clear="both">
+
+### 🎓 Internship Manager
+
+<img src="./internship.svg" alt="Animated 3D stack of documents" width="150" align="right">
+
+A system for managing student internships, built in a team of four. It includes automatically filled practice reports, background jobs and a Docker setup for local development.
+
+`Laravel` `Vue.js` `MariaDB` `MinIO` `Docker`
+
+[API](https://github.com/YehorSk/internship-manager-api) · [Web app](https://github.com/YehorSk/internship-manager-web)
+
+<br clear="both">
+
+### 🎤 [nConnect](https://github.com/YehorSk/nConnect)
+
+<img src="./nconnect.svg" alt="Animated 3D conference schedule" width="150" align="right">
+
+A conference website with a full admin panel for stages, speakers, talks and sponsors. Attendees choose their talks when they register, with capacity limits and checks for overlapping times.
+
+`Laravel` `Vue.js`
+
+<br clear="both">
+
+## 🛠️ Tech stack
+
+<img src="./stack.svg" alt="Animated 3D ring of the technologies listed below" width="100%">
+
+- **Mobile:** Kotlin, Android, Jetpack Compose, Firebase, Flutter
+- **Backend and web:** Spring Boot, Laravel, PHP, Vue.js
+- **Data and infrastructure:** MariaDB, Docker, Kubernetes
